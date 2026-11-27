@@ -1,0 +1,48 @@
+{
+  "line": "L1",
+  "peers": [
+    "feed",
+    "cam-a",
+    "cam-b",
+    "diverter",
+    "packing"
+  ],
+  "recipes": [
+    {
+      "id": "P7-r1",
+      "views": {
+        "cam-a": [
+          3
+        ],
+        "cam-b": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "P7-r2",
+      "views": {
+        "cam-a": [
+          4
+        ],
+        "cam-b": [
+          5
+        ]
+      }
+    }
+  ],
+  "bins": [
+    {
+      "id": "B-good",
+      "lane": "pass"
+    },
+    {
+      "id": "B-review",
+      "lane": "review"
+    },
+    {
+      "id": "B-next",
+      "lane": "pass"
+    }
+  ]
+}
